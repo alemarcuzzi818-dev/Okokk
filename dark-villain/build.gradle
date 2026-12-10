@@ -1,4 +1,4 @@
-plugins { id 'net.minecraftforge.gradle' }
+apply plugin: 'net.minecraftforge.gradle'
 version = '1.0.0'
 group = 'com.superpowers'
 base { archivesName = 'dark_villain' }
