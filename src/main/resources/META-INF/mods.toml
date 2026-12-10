@@ -3,18 +3,18 @@ loaderVersion="[47,)"
 license="MIT"
 [[mods]]
 modId="superpowers"
-version="1.0.0"
+version="1.0.1"
 displayName="SuperPowers"
-description='''Tres poderes: teletransporte, habilidades elementales y poderes oscuros.'''
+description='''Tres poderes en un solo mod: teletransporte, habilidades elementales y poderes oscuros.'''
 [[dependencies.superpowers]]
 modId="forge"
 mandatory=true
-versionRange="[47.2.9,)"
+versionRange="[47.4.29,)"
 ordering="NONE"
 side="BOTH"
 [[dependencies.superpowers]]
 modId="minecraft"
 mandatory=true
-versionRange="[1.20.1,1.21)"
+versionRange="[1.20.1,1.20.2)"
 ordering="NONE"
 side="BOTH"
