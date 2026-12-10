@@ -1,9 +1,2 @@
-pluginManagement {
-    repositories {
-        gradlePluginPortal()
-        maven { url = 'https://maven.minecraftforge.net/' }
-        mavenCentral()
-    }
-}
-rootProject.name = 'SuperPowers-Forge-1.20.1'
-include 'portal-master', 'elemental-gods', 'dark-villain'
+pluginManagement { repositories { gradlePluginPortal(); maven { url = 'https://maven.minecraftforge.net/' }; mavenCentral() } }
+rootProject.name = 'superpowers-forge-1.20.1'
