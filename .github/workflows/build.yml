@@ -1,4 +1,4 @@
-name: Build Forge mods
+name: Build SuperPowers Forge 1.20.1
 on:
   push:
     branches: [ main ]
@@ -17,14 +17,14 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.8'
-      - name: Build all mods
-        run: gradle --no-daemon :portal-master:build :elemental-gods:build :dark-villain:build
-      - name: Upload JAR files
-        uses: actions/upload-artifact@v4
+      - name: Build combined mod
+        run: gradle --no-daemon clean build
+      - name: Verify JAR contents
+        run: |
+          test -f build/libs/superpowers-forge-1.20.1-1.0.0.jar
+          jar tf build/libs/superpowers-forge-1.20.1-1.0.0.jar | grep -E 'META-INF/mods.toml|SuperPowers.class'
+      - uses: actions/upload-artifact@v4
         with:
-          name: superpowers-forge-1.20.1
-          path: |
-            portal-master/build/libs/*.jar
-            elemental-gods/build/libs/*.jar
-            dark-villain/build/libs/*.jar
+          name: SuperPowers-Forge-1.20.1-47.2.9
+          path: build/libs/*.jar
           if-no-files-found: error
