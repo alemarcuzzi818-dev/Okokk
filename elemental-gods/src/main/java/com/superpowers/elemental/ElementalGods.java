@@ -12,7 +12,7 @@ import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
 
-@Mod(ELEMENTAL_GODS.MODID)
+@Mod(ElementalGods.MODID)
 public class ElementalGods {
     public static final String MODID = "elemental_gods";
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
