@@ -1,2 +1,5 @@
-plugins { id 'base' }
+buildscript {
+    repositories { maven { url = 'https://maven.minecraftforge.net' }; mavenCentral(); gradlePluginPortal() }
+    dependencies { classpath 'net.minecraftforge.gradle:ForgeGradle:6.0.+' }
+}
 allprojects { group = 'com.superpowers'; version = '1.0.0' }
