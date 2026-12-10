@@ -1,0 +1,2 @@
+plugins { id 'base' }
+allprojects { group = 'com.superpowers'; version = '1.0.0' }
