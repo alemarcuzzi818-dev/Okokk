@@ -12,7 +12,7 @@ import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
 
-@Mod(DARK_VILLAIN.MODID)
+@Mod(DarkVillain.MODID)
 public class DarkVillain {
     public static final String MODID = "dark_villain";
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
