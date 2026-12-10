@@ -17,14 +17,16 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.8'
-      - name: Build combined mod
+      - name: Build single mod
         run: gradle --no-daemon clean build
-      - name: Verify JAR contents
+      - name: Check compiled JAR
         run: |
-          test -f build/libs/superpowers-forge-1.20.1-1.0.0.jar
-          jar tf build/libs/superpowers-forge-1.20.1-1.0.0.jar | grep -E 'META-INF/mods.toml|SuperPowers.class'
+          JAR="build/libs/superpowers-forge-1.20.1-47.4.29-1.0.1.jar"
+          test -f "$JAR"
+          jar tf "$JAR" | grep -q 'META-INF/mods.toml'
+          jar tf "$JAR" | grep -q 'com/superpowers/SuperPowers.class'
       - uses: actions/upload-artifact@v4
         with:
-          name: SuperPowers-Forge-1.20.1-47.2.9
+          name: SuperPowers-Forge-1.20.1-47.4.29
           path: build/libs/*.jar
           if-no-files-found: error
