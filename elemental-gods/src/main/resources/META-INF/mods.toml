@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="elemental_gods"
+version="1.0.0"
+displayName="Elemental Gods"
+description='''Elemental Gods para Minecraft 1.20.1.'''
+[[dependencies.elemental_gods]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.elemental_gods]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
