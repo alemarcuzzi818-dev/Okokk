@@ -11,20 +11,31 @@ buildscript {
 apply plugin: 'net.minecraftforge.gradle'
 
 group = 'com.superpowers'
-version = '1.0.0'
-base { archivesName = 'superpowers-forge-1.20.1' }
+version = '1.0.1'
+base { archivesName = 'superpowers-forge-1.20.1-47.4.29' }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 minecraft {
     mappings channel: 'official', version: '1.20.1'
     runs {
-        client { workingDirectory project.file('run'); property 'forge.logging.console.level', 'debug'; mods { superpowers { source sourceSets.main } } }
-        server { workingDirectory project.file('run'); property 'forge.logging.console.level', 'debug'; mods { superpowers { source sourceSets.main } } }
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            mods { superpowers { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            mods { superpowers { source sourceSets.main } }
+        }
     }
 }
 
 dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.2.9'
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.29'
 }
-tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
