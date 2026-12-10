@@ -12,7 +12,7 @@ import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
 
-@Mod(PORTAL_MASTER.MODID)
+@Mod(PortalMaster.MODID)
 public class PortalMaster {
     public static final String MODID = "portal_master";
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
