@@ -1,9 +1,10 @@
-# SuperPowers — Minecraft Java 1.20.1 (Forge)
+# SuperPowers — un solo mod para Minecraft Java 1.20.1
 
-Tres mods independientes para Forge 47.2.0 y Java 17.
+**Loader:** Forge 47.2.9 · **Java:** 17
 
-- **Portal Master**: Vara de Portales; clic derecho para un desplazamiento corto hacia delante.
-- **Elemental Gods**: Núcleo Elemental; clic derecho para activar velocidad, salto y resistencia al fuego.
-- **Dark Villain**: Orbe Oscuro; clic derecho para activar invisibilidad, visión nocturna y caída lenta.
+Un solo archivo JAR incluye los tres poderes:
+- Vara de Portales: clic derecho para teletransportarte unos bloques hacia donde miras.
+- Núcleo Elemental: clic derecho para obtener velocidad, salto y resistencia al fuego.
+- Orbe Oscuro: clic derecho para invisibilidad, visión nocturna y caída lenta.
 
-Los objetos aparecen en la pestaña creativa Tools & Utilities. El workflow de GitHub Actions compila los tres proyectos y publica un artefacto con los JAR.
+Los tres objetos aparecen en Creativo → Tools & Utilities. GitHub Actions compila y verifica el JAR único.
